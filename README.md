@@ -6,27 +6,30 @@ This project implements a reinforcement learning (RL) agent trained using policy
 
 Reinforcement learning is a branch of machine learning where an agent learns to make decisions by trial and error. The goal is to maximize the total reward over time by choosing the best actions in a given environment.
 
-Key concepts:
-- **Agent**: Learns to act in an environment.
-- **Environment**: Consist in the "map" which the agent can interact to.
-- **Policy**: The `strategy` used by the agent to select actions, general speaking, this is what we aim to train, it receives and state of the environment and returns the action.
+## Key concepts:
+
+- **Agent**: Learns to act in an environment.  
+- **Environment**: Consists of the "map" with which the agent can interact.  
+- **Policy**: The **strategy** used by the agent to select actions. Generally speaking, this is what we aim to train. It receives a state of the environment and returns an action.  
 - **Reward**: A scalar signal that guides learning.
 
 ## CoinRun
 
-Coin run is one of the avalaible environments in Procgen, one of the advantage of Procgen, is that it can create multiple different maps generativily, which improves the ability of the agent to learn from differents dipositions of the map.
+**CoinRun** is one of the available environments in Procgen. One of the advantages of Procgen is that it can generate multiple different maps procedurally, which improves the agent's ability to learn from different configurations of the environment.
 
-It consist in a platform alike game, with avalaible actions like jump, or move right and left. Also there are multiple obstacles around, some statics others mobile.
+It consists of a platform-like game, with available actions such as jumping or moving left and right. There are also multiple obstacles, some static and others mobile.
 
-The objective is to reach a **coin** avalaible in each map.
+The objective is to reach a **coin** available in each map.
+
 
 ## Algorithms Used
 
 This implementation uses a **policy-based method**, such as:
-- Advantage Actor-Critic (A2C), Proximal Policy Optimization (PPO)
+- Advantage Actor-Critic (A2C)
 - **Entropy regularization** to encourage exploration and prevent premature convergence
 
-The actor critic method makes use of an actor, which predicts the best action per state. Is the agent itself. Plus a critic, a separate neural network which tries to predict the reward in long term of the action taked.
+The **Actor-Critic** method makes use of an actor, which predicts the best action for each state — it is the agent itself. In addition, it uses a **critic**, a separate neural network that tries to predict the long-term reward of the action taken.
+
 
 ## Tests
 
